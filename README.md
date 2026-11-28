@@ -28,7 +28,7 @@ Settings that follow your monitors, docks on any edge, screen layouts and downlo
 - **Download from a link:** drop or paste a link on the shelf. Direct files are fetched by Nimbus; videos and pictures from sites go through yt-dlp and gallery-dl, only if you turn that on and install them.
 - **Sound:** an app's volume on one output only (complete panel); a Grid panel with every app on every output.
 - **Dock:** unread notification count on app icons; each app's recent files and Run as administrator on right-click.
-- **Start:** the search does things (sums, units, open windows, lock, sleep, "timer 10m", notes, empty the Recycle Bin) and opens Run commands (%appdata%, regedit, ms-settings:); restart in safe mode from the power menu.
+- **Start:** the search does things (sums, units, open windows, lock, sleep, "timer 10m", notes, empty the Recycle Bin) and opens folders and Run commands (%appdata%, regedit, ms-settings:; start with `>` to run a command with arguments). The power menu says where to find safe mode in "Restart to advanced options".
 - **Microphone and camera in use:** a dot on their icon; click it to see which app.
 - **Tray icons pinned per dock.**
 - **About and backup:** export the settings, a full backup, restore (with undo), back to defaults; What's new; a diagnostics log.
@@ -107,12 +107,16 @@ With "Hide the Windows taskbar" on (the default), the whole Windows taskbar is h
 | Each app's "Show notification banners" switch (2.0) | Only if you turn on "Hide Windows' own banners" and confirm (off by default) | Every app's original value is saved first, and put back when the option goes off or the mod stops. |
 | Night light, power plan, brightness, Bluetooth, Wi‑Fi, volume, keyboard language (2.0) | Only when you click them, like in Windows' quick settings | They're your choices, so they stay as you set them. |
 | The default sound output, the one for calls, and each app's output (2.0, complete sound panel only, off by default) | Only when you drag an app or click Default or Calls. It uses the same parts of Windows its Sound settings use, which Microsoft doesn't document | Windows keeps them, as in Settings › Sound › Volume mixer. An app on a second output is a copy Nimbus plays while it runs. Going back to the simple panel puts it all back. |
-| Which monitors are on, the main one, position and resolution (2.1, screen layouts) | Only when you apply a saved layout | Windows asks to keep it for 15 seconds and goes back by itself if nobody confirms, as in its own Display settings. |
-| A boot entry for safe mode (2.1) | Only when you pick "Restart in safe mode" in the power menu and allow the administrator prompt | It's set for the next start only, so the start after that is normal again. |
+| Which monitors are on, the main one, position and resolution (2.1, screen layouts) | Only when you apply a saved layout | Nimbus asks to keep it for 15 seconds; Windows saves it only when you click OK. Cancel, or no answer, puts the previous one back. |
+| An app's volume on one output (2.1, complete sound panel) | Only when you change it | Windows keeps it per app, as in its volume mixer. |
 
 **BatteryHub** (2.0, optional, off by default): with "Devices: use BatteryHub" on, Nimbus runs [BatteryHub](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) (installed separately) hidden every 5 minutes, only to read the batteries of USB receivers; it closes by itself.
 
-**yt-dlp and gallery-dl** (2.1, optional, off by default): with link downloads for sites turned on, Nimbus runs the copies you installed yourself to save a video or picture you dropped on the shelf. It never downloads a program.
+**Shelf downloads** (2.1): dropping a link on the shelf, or pasting one with Ctrl+V, downloads it at once (so a one-time sign-in or reset link gets used up). Direct links are a plain request with a browser user agent and no cookies; the only way to turn them off is to turn the shelf off. Downloads stay on the shelf until the mod stops.
+
+**yt-dlp and gallery-dl** (2.1, optional, off by default): with downloads from sites turned on, Nimbus runs the copies you installed yourself to save a video or picture. It never downloads yt-dlp or gallery-dl.
+
+**Explorer guard** (2.1): a small part inside Explorer checks the bar. If it crashes or freezes, it gives the Windows taskbar back at once, ends the bar and starts it again (at most three times in five minutes).
 
 If the Windows taskbar ever stays hidden, turn the mod off or restart Explorer.
 
@@ -144,7 +148,7 @@ Ajustes que seguem os seus monitores, dock em qualquer borda, arranjos de telas 
 - **Baixar por link:** solte ou cole um link na prateleira. Arquivos diretos o Nimbus baixa; vídeos e imagens de sites vão pelo yt-dlp e pelo gallery-dl, só se você ligar e instalar.
 - **Som:** o volume de um app numa saída só (painel completo); painel Grade com cada app em cada saída.
 - **Dock:** número de notificações não lidas no ícone dos apps; arquivos recentes e Executar como administrador no botão direito.
-- **Iniciar:** a busca faz coisas (contas, unidades, janelas abertas, bloquear, suspender, "timer 10m", notas, esvaziar a lixeira) e abre comandos do Executar (%appdata%, regedit, ms-settings:); reiniciar no modo de segurança pelo menu de energia.
+- **Iniciar:** a busca faz coisas (contas, unidades, janelas abertas, bloquear, suspender, "timer 10m", notas, esvaziar a lixeira) e abre pastas e comandos do Executar (%appdata%, regedit, ms-settings:; comece com `>` pra rodar um comando com argumentos). O menu de energia diz onde achar o modo de segurança em "Reiniciar nas opções avançadas".
 - **Microfone e câmera em uso:** um ponto no ícone deles; clique pra ver qual app.
 - **Bandeja fixada por dock.**
 - **Sobre e backup:** exportar os ajustes, backup completo, restaurar (com desfazer), voltar ao padrão; Novidades; um registro de diagnóstico.
@@ -213,11 +217,15 @@ Com "Esconder a barra do Windows" ligado (o padrão), a barra do Windows some in
 | O botão "Mostrar faixas de notificação" de cada app (2.0) | Só se você ligar "Esconder os avisos do Windows" e confirmar (desligado por padrão) | O valor original de cada app é salvo antes, e volta quando a opção é desligada ou o mod para. |
 | Luz noturna, plano de energia, brilho, Bluetooth, Wi‑Fi, volume, idioma do teclado (2.0) | Só quando você clica, como nas configurações rápidas do Windows | São escolhas suas e ficam como você deixou. |
 | A saída de som padrão, a das chamadas e a de cada app (2.0, só no painel de som completo, desligado por padrão) | Só quando você arrasta um app ou clica em Padrão ou Chamadas. Usa as mesmas partes do Windows que as Configurações de som usam, que a Microsoft não documenta | O Windows guarda, como em Configurações › Som › Mixer de volume. Um app numa segunda saída é uma cópia que o Nimbus toca enquanto roda. Voltar pro painel simples desfaz tudo. |
-| Quais monitores ligam, o principal, a posição e a resolução (2.1, arranjos de telas) | Só quando você aplica um arranjo salvo | O Windows pergunta se mantém por 15 segundos e volta sozinho se ninguém confirmar, como nas próprias Configurações de vídeo. |
-| Uma entrada de inicialização pro modo de segurança (2.1) | Só quando você escolhe "Reiniciar no modo de segurança" no menu de energia e permite o aviso de administrador | Vale só pro próximo início; o seguinte já volta ao normal. |
+| Quais monitores ligam, o principal, a posição e a resolução (2.1, arranjos de telas) | Só quando você aplica um arranjo salvo | O Nimbus pergunta se mantém por 15 segundos; o Windows só grava quando você clica em OK. Cancelar, ou não responder, volta o anterior. |
+| O volume de um app numa saída (2.1, painel de som completo) | Só quando você muda | O Windows guarda por app, como no mixer de volume. |
 
 **BatteryHub** (2.0, opcional, desligado por padrão): com "Dispositivos: usar o BatteryHub" ligado, o Nimbus roda o [BatteryHub](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) (instalado à parte) escondido a cada 5 minutos, só pra ler a bateria de receptores USB; ele fecha sozinho.
 
-**yt-dlp e gallery-dl** (2.1, opcionais, desligados por padrão): com os downloads de sites ligados, o Nimbus roda as cópias que você mesmo instalou pra salvar um vídeo ou imagem que você soltou na prateleira. Ele nunca baixa programa nenhum.
+**Downloads da prateleira** (2.1): soltar um link na prateleira, ou colar com Ctrl+V, já baixa na hora (então um link de uso único, de login ou de troca de senha, é gasto). Links diretos são um pedido simples com o agente de um navegador e sem cookies; o único jeito de desligar é desligar a prateleira. Os downloads ficam na prateleira até o mod parar.
+
+**yt-dlp e gallery-dl** (2.1, opcionais, desligados por padrão): com os downloads de sites ligados, o Nimbus roda as cópias que você mesmo instalou pra salvar um vídeo ou imagem. Ele nunca baixa o yt-dlp nem o gallery-dl.
+
+**Guarda no Explorador** (2.1): uma parte pequena dentro do Explorador vigia a barra. Se ela cair ou travar, devolve a barra do Windows na hora, fecha a barra e abre de novo (no máximo três vezes em cinco minutos).
 
 Se a barra do Windows ficar escondida, desligue o mod ou reinicie o Explorador.

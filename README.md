@@ -13,11 +13,31 @@ A [Windhawk](https://windhawk.net) mod that replaces the Windows taskbar with a 
 1. Install [Windhawk](https://windhawk.net).
 2. In Windhawk, open **Explore**, search for **Nimbus Menu** and click **Install**.
 
-In 1.1 (the version on Windhawk today) the settings are on the mod's page in Windhawk (**Settings** tab). From 2.0 on, Nimbus has its own settings window: right-click the dock → **Settings**. The first time, a guided setup asks a few questions; you can change everything later in the settings.
+Nimbus has its own settings window: right-click the dock → **Settings**. The first time, a guided setup asks a few questions; you can change everything later in the settings. From 2.1 on, a setting that can differ per monitor shows **All ① ② ③** in its row: click a monitor's number to give it its own value.
 
 ## Versions
 
-### 2.0.0: awaiting Windhawk's approval ([follow the review](https://github.com/ramensoftware/windhawk-mods/pull/7752))
+### 2.1.0: in review on Windhawk ([follow the review](https://github.com/ramensoftware/windhawk-mods/pull/8053))
+
+Settings that follow your monitors, docks on any edge, screen layouts and downloads on the shelf.
+
+- **Settings per monitor, in the row:** each setting that can differ per monitor has **All ① ② ③**. One click gives that monitor its own value right under the setting; click again to undo. Status items, tray icons and the Start button use the same grid: All, one cell per dock, Center, Start.
+- **Which monitor is which:** a mini-map of your monitors with **Identify** on those pages; hovering a monitor's number shows it big on that monitor.
+- **Docks on any edge:** bottom, top, left or right, per monitor. Each dock shows all apps, the open ones, the pinned ones or none.
+- **Screen layouts:** save which monitors are on, the main one, where they sit and the resolution, and switch in one click from the dock, the Center or Start.
+- **Download from a link:** drop or paste a link on the shelf. Direct files are fetched by Nimbus; videos and pictures from sites go through yt-dlp and gallery-dl, only if you turn that on and install them.
+- **Sound:** an app's volume on one output only (complete panel); a Grid panel with every app on every output.
+- **Dock:** unread notification count on app icons; each app's recent files and Run as administrator on right-click.
+- **Start:** the search does things (sums, units, open windows, lock, sleep, "timer 10m", notes, empty the Recycle Bin) and opens Run commands (%appdata%, regedit, ms-settings:); restart in safe mode from the power menu.
+- **Microphone and camera in use:** a dot on their icon; click it to see which app.
+- **Tray icons pinned per dock.**
+- **About and backup:** export the settings, a full backup, restore (with undo), back to defaults; What's new; a diagnostics log.
+- **Guided setup** picks up where you stopped and asks before replacing per-monitor choices. The settings search finds monitors by name; Enter opens the first result.
+- **Steadier:** if the bar crashes, Windows' taskbar comes back at once and Nimbus reopens; a dock that goes missing (also an auto-hide one that stops coming back) is made again.
+
+![Settings, Dock page, with a monitor's own values under each setting](images/2.1-dock.jpg)
+
+### 2.0.0: Nov 25, 2026 (published on Windhawk)
 
 Adds the status area, a control center, a player and notifications of its own.
 
@@ -75,6 +95,8 @@ A log shows what the mod was doing, and helps a lot with bugs.
 
 Turn debug logging off again when you're done.
 
+From 2.1 on, Nimbus also keeps a short log of its own (openings, docks, crashes, freezes; the last two days): **Settings → About and backup → Diagnostics → Open**.
+
 ## What it changes in Windows
 
 With "Hide the Windows taskbar" on (the default), the whole Windows taskbar is hidden; from 2.0 on, Nimbus brings back its tray, clock and quick settings. A few of Nimbus' actions are Windows settings:
@@ -85,8 +107,12 @@ With "Hide the Windows taskbar" on (the default), the whole Windows taskbar is h
 | Each app's "Show notification banners" switch (2.0) | Only if you turn on "Hide Windows' own banners" and confirm (off by default) | Every app's original value is saved first, and put back when the option goes off or the mod stops. |
 | Night light, power plan, brightness, Bluetooth, Wi‑Fi, volume, keyboard language (2.0) | Only when you click them, like in Windows' quick settings | They're your choices, so they stay as you set them. |
 | The default sound output, the one for calls, and each app's output (2.0, complete sound panel only, off by default) | Only when you drag an app or click Default or Calls. It uses the same parts of Windows its Sound settings use, which Microsoft doesn't document | Windows keeps them, as in Settings › Sound › Volume mixer. An app on a second output is a copy Nimbus plays while it runs. Going back to the simple panel puts it all back. |
+| Which monitors are on, the main one, position and resolution (2.1, screen layouts) | Only when you apply a saved layout | Windows asks to keep it for 15 seconds and goes back by itself if nobody confirms, as in its own Display settings. |
+| A boot entry for safe mode (2.1) | Only when you pick "Restart in safe mode" in the power menu and allow the administrator prompt | It's set for the next start only, so the start after that is normal again. |
 
 **BatteryHub** (2.0, optional, off by default): with "Devices: use BatteryHub" on, Nimbus runs [BatteryHub](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) (installed separately) hidden every 5 minutes, only to read the batteries of USB receivers; it closes by itself.
+
+**yt-dlp and gallery-dl** (2.1, optional, off by default): with link downloads for sites turned on, Nimbus runs the copies you installed yourself to save a video or picture you dropped on the shelf. It never downloads a program.
 
 If the Windows taskbar ever stays hidden, turn the mod off or restart Explorer.
 
@@ -103,11 +129,29 @@ Mod do [Windhawk](https://windhawk.net) que troca a barra de tarefas do Windows 
 1. Instale o [Windhawk](https://windhawk.net).
 2. No Windhawk, abra **Explore** (Explorar), busque **Nimbus Menu** e clique em **Install**.
 
-Na 1.1 (a que está no Windhawk hoje), os ajustes ficam na página do mod no Windhawk (aba **Settings**). A partir da 2.0, o Nimbus tem janela de ajustes própria: botão direito na dock → **Ajustes**. Na primeira vez, um modo guiado faz umas perguntas; dá pra mudar tudo depois nos ajustes.
+O Nimbus tem janela de ajustes própria: botão direito na dock → **Ajustes**. Na primeira vez, a configuração guiada faz umas perguntas; dá pra mudar tudo depois nos ajustes. A partir da 2.1, um ajuste que pode ser diferente em cada monitor mostra **Todos ① ② ③** na linha: clique no número de um monitor pra dar a ele um valor próprio.
 
 ### Versões
 
-**2.0.0: aguardando aprovação do Windhawk** ([acompanhar a revisão](https://github.com/ramensoftware/windhawk-mods/pull/7752))
+**2.1.0: em revisão no Windhawk** ([acompanhar a revisão](https://github.com/ramensoftware/windhawk-mods/pull/8053))
+
+Ajustes que seguem os seus monitores, dock em qualquer borda, arranjos de telas e downloads na prateleira.
+
+- **Ajustes por monitor, na linha:** cada ajuste que pode ser diferente em cada monitor tem **Todos ① ② ③**. Um clique dá ao monitor um valor próprio logo embaixo do ajuste; outro clique desfaz. Itens da área de status, ícones da bandeja e o botão Iniciar usam a mesma grade: Todas, uma casinha por dock, Central, Iniciar.
+- **Qual monitor é qual:** um minimapa dos monitores com **Identificar** nessas páginas; passar o mouse no número de um monitor mostra ele grande naquele monitor.
+- **Dock em qualquer borda:** embaixo, em cima, à esquerda ou à direita, por monitor. Cada dock mostra todos os apps, os abertos, os fixados ou nenhum.
+- **Arranjos de telas:** guarde quais monitores ligam, qual é o principal, a posição e a resolução, e troque num clique pela dock, pela Central ou pelo Iniciar.
+- **Baixar por link:** solte ou cole um link na prateleira. Arquivos diretos o Nimbus baixa; vídeos e imagens de sites vão pelo yt-dlp e pelo gallery-dl, só se você ligar e instalar.
+- **Som:** o volume de um app numa saída só (painel completo); painel Grade com cada app em cada saída.
+- **Dock:** número de notificações não lidas no ícone dos apps; arquivos recentes e Executar como administrador no botão direito.
+- **Iniciar:** a busca faz coisas (contas, unidades, janelas abertas, bloquear, suspender, "timer 10m", notas, esvaziar a lixeira) e abre comandos do Executar (%appdata%, regedit, ms-settings:); reiniciar no modo de segurança pelo menu de energia.
+- **Microfone e câmera em uso:** um ponto no ícone deles; clique pra ver qual app.
+- **Bandeja fixada por dock.**
+- **Sobre e backup:** exportar os ajustes, backup completo, restaurar (com desfazer), voltar ao padrão; Novidades; um registro de diagnóstico.
+- **Configuração guiada** continua de onde você parou e pergunta antes de trocar escolhas por monitor. A busca nos ajustes acha monitores pelo nome; Enter abre o primeiro resultado.
+- **Mais firme:** se a barra cair, a do Windows volta na hora e o Nimbus reabre; uma dock que some (também a que esconde sozinha e para de voltar) é refeita.
+
+**2.0.0: 25 nov. 2026 (publicada no Windhawk)**
 
 Traz a área de status, uma central de controle, um player e notificações próprias.
 
@@ -157,6 +201,8 @@ O log mostra o que o mod estava fazendo e ajuda muito a achar bugs.
 
 Depois desligue o debug logging de novo.
 
+A partir da 2.1, o Nimbus também guarda um registro próprio curto (aberturas, docks, quedas, travadas; os últimos dois dias): **Ajustes → Sobre e backup → Diagnóstico → Abrir**.
+
 ### O que muda no Windows
 
 Com "Esconder a barra do Windows" ligado (o padrão), a barra do Windows some inteira; a partir da 2.0, o Nimbus traz de volta a bandeja, o relógio e as configurações rápidas. Algumas ações do Nimbus são configurações do Windows:
@@ -167,7 +213,11 @@ Com "Esconder a barra do Windows" ligado (o padrão), a barra do Windows some in
 | O botão "Mostrar faixas de notificação" de cada app (2.0) | Só se você ligar "Esconder os avisos do Windows" e confirmar (desligado por padrão) | O valor original de cada app é salvo antes, e volta quando a opção é desligada ou o mod para. |
 | Luz noturna, plano de energia, brilho, Bluetooth, Wi‑Fi, volume, idioma do teclado (2.0) | Só quando você clica, como nas configurações rápidas do Windows | São escolhas suas e ficam como você deixou. |
 | A saída de som padrão, a das chamadas e a de cada app (2.0, só no painel de som completo, desligado por padrão) | Só quando você arrasta um app ou clica em Padrão ou Chamadas. Usa as mesmas partes do Windows que as Configurações de som usam, que a Microsoft não documenta | O Windows guarda, como em Configurações › Som › Mixer de volume. Um app numa segunda saída é uma cópia que o Nimbus toca enquanto roda. Voltar pro painel simples desfaz tudo. |
+| Quais monitores ligam, o principal, a posição e a resolução (2.1, arranjos de telas) | Só quando você aplica um arranjo salvo | O Windows pergunta se mantém por 15 segundos e volta sozinho se ninguém confirmar, como nas próprias Configurações de vídeo. |
+| Uma entrada de inicialização pro modo de segurança (2.1) | Só quando você escolhe "Reiniciar no modo de segurança" no menu de energia e permite o aviso de administrador | Vale só pro próximo início; o seguinte já volta ao normal. |
 
 **BatteryHub** (2.0, opcional, desligado por padrão): com "Dispositivos: usar o BatteryHub" ligado, o Nimbus roda o [BatteryHub](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) (instalado à parte) escondido a cada 5 minutos, só pra ler a bateria de receptores USB; ele fecha sozinho.
+
+**yt-dlp e gallery-dl** (2.1, opcionais, desligados por padrão): com os downloads de sites ligados, o Nimbus roda as cópias que você mesmo instalou pra salvar um vídeo ou imagem que você soltou na prateleira. Ele nunca baixa programa nenhum.
 
 Se a barra do Windows ficar escondida, desligue o mod ou reinicie o Explorador.

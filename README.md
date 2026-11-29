@@ -28,6 +28,8 @@ Settings that follow your monitors, docks on any edge, screen layouts and downlo
 - **Download from a link:** drop or paste a link on the shelf. Direct files are fetched by Nimbus; videos and pictures from sites go through yt-dlp and gallery-dl, only if you turn that on and install them.
 - **Sound:** an app's volume on one output only (complete panel); a Grid panel with every app on every output.
 - **Dock:** unread notification count on app icons; each app's recent files and Run as administrator on right-click.
+- **Hide only under a window:** auto-hide can wait for a window to cover the dock; on the desktop it stays out (Dock › Hiding › When to hide, also per monitor). Asked in the issues.
+- **The new BatteryHub:** USB receivers' batteries are read from BatteryHub's notification-area icons; Nimbus no longer runs it.
 - **Start:** the search does things (sums, units, open windows, lock, sleep, "timer 10m", notes, empty the Recycle Bin) and opens folders and Run commands (%appdata%, regedit, ms-settings:; start with `>` to run a command with arguments). The power menu says where to find safe mode in "Restart to advanced options".
 - **Microphone and camera in use:** a dot on their icon; click it to see which app.
 - **Tray icons pinned per dock.**
@@ -110,7 +112,7 @@ With "Hide the Windows taskbar" on (the default), the whole Windows taskbar is h
 | Which monitors are on, the main one, position and resolution (2.1, screen layouts) | Only when you apply a saved layout | Nimbus asks to keep it for 15 seconds; Windows saves it only when you click OK. Cancel, or no answer, puts the previous one back. |
 | An app's volume on one output (2.1, complete sound panel) | Only when you change it | Windows keeps it per app, as in its volume mixer. |
 
-**BatteryHub** (2.0, optional, off by default): with "Devices: use BatteryHub" on, Nimbus runs [BatteryHub](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) (installed separately) hidden every 5 minutes, only to read the batteries of USB receivers; it closes by itself.
+**BatteryHub** (optional): [BatteryHub](https://github.com/ferloom/Wireless-Device-Battery-Monitor), installed and running separately, reads USB receivers that Windows doesn't. From 2.1, with its *Widget › Show as notification-area icons* on, Nimbus reads those icons' tooltips and shows the devices in its Devices panel. Nimbus doesn't run BatteryHub or talk to it (2.0 ran the original C++ one with `--json`; that one is gone from GitHub).
 
 **Shelf downloads** (2.1): dropping a link on the shelf, or pasting one with Ctrl+V, downloads it at once (so a one-time sign-in or reset link gets used up). Direct links are a plain request with a browser user agent and no cookies; the only way to turn them off is to turn the shelf off. Downloads stay on the shelf until the mod stops.
 
@@ -148,6 +150,8 @@ Ajustes que seguem os seus monitores, dock em qualquer borda, arranjos de telas 
 - **Baixar por link:** solte ou cole um link na prateleira. Arquivos diretos o Nimbus baixa; vídeos e imagens de sites vão pelo yt-dlp e pelo gallery-dl, só se você ligar e instalar.
 - **Som:** o volume de um app numa saída só (painel completo); painel Grade com cada app em cada saída.
 - **Dock:** número de notificações não lidas no ícone dos apps; arquivos recentes e Executar como administrador no botão direito.
+- **Esconder só com janela por cima:** esconder sozinha pode esperar uma janela cobrir a dock; na área de trabalho ela fica à mostra (Dock › Esconder › Quando esconder, também por monitor). Pedido nas issues.
+- **O BatteryHub novo:** as baterias dos receptores USB são lidas dos ícones do BatteryHub na bandeja; o Nimbus não abre mais ele.
 - **Iniciar:** a busca faz coisas (contas, unidades, janelas abertas, bloquear, suspender, "timer 10m", notas, esvaziar a lixeira) e abre pastas e comandos do Executar (%appdata%, regedit, ms-settings:; comece com `>` pra rodar um comando com argumentos). O menu de energia diz onde achar o modo de segurança em "Reiniciar nas opções avançadas".
 - **Microfone e câmera em uso:** um ponto no ícone deles; clique pra ver qual app.
 - **Bandeja fixada por dock.**
@@ -220,7 +224,7 @@ Com "Esconder a barra do Windows" ligado (o padrão), a barra do Windows some in
 | Quais monitores ligam, o principal, a posição e a resolução (2.1, arranjos de telas) | Só quando você aplica um arranjo salvo | O Nimbus pergunta se mantém por 15 segundos; o Windows só grava quando você clica em OK. Cancelar, ou não responder, volta o anterior. |
 | O volume de um app numa saída (2.1, painel de som completo) | Só quando você muda | O Windows guarda por app, como no mixer de volume. |
 
-**BatteryHub** (2.0, opcional, desligado por padrão): com "Dispositivos: usar o BatteryHub" ligado, o Nimbus roda o [BatteryHub](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) (instalado à parte) escondido a cada 5 minutos, só pra ler a bateria de receptores USB; ele fecha sozinho.
+**BatteryHub** (opcional): o [BatteryHub](https://github.com/ferloom/Wireless-Device-Battery-Monitor), instalado e aberto à parte, lê receptores USB que o Windows não lê. A partir da 2.1, com o *Widget › Show as notification-area icons* dele ligado, o Nimbus lê as dicas desses ícones e mostra os aparelhos no painel Dispositivos. O Nimbus não abre o BatteryHub nem conversa com ele (a 2.0 rodava o original em C++ com `--json`; esse saiu do GitHub).
 
 **Downloads da prateleira** (2.1): soltar um link na prateleira, ou colar com Ctrl+V, já baixa na hora (então um link de uso único, de login ou de troca de senha, é gasto). Links diretos são um pedido simples com o agente de um navegador e sem cookies; o único jeito de desligar é desligar a prateleira. Os downloads ficam na prateleira até o mod parar.
 

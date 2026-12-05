@@ -30,7 +30,7 @@ Settings that follow your monitors, docks on any edge, screen layouts and downlo
 - **Dock:** unread notification count on app icons; each app's recent files and Run as administrator on right-click.
 - **Hide only under a window:** auto-hide can wait for a window over the dock; with no window over it (on the desktop) it stays visible (Dock › Hiding › When to hide, also per monitor). Asked in the issues.
 - **BatteryHub 2:** USB receivers' batteries are read from BatteryHub's notification-area icons; Nimbus no longer runs it.
-- **Coming in 2.1.1 (in testing):** the Downloads tab also finds downloads on the Desktop and in each browser's folder, and no longer gets lost among game files; after a game changes the display mode, the Windows taskbar no longer takes up room under the dock again.
+- **Coming in 2.2 (in development):** screen corners (issue #2), an *All* option for the tray icons (issue #3), and fixes: the Downloads tab also finds downloads on the Desktop and in each browser's folder, and no longer gets lost among game files; after a game changes the display mode, the Windows taskbar no longer takes up room under the dock again.
 - **Start:** the search does things (sums, units, open windows, lock, sleep, "timer 10m", notes, empty the Recycle Bin) and opens folders and Run commands (%appdata%, regedit, ms-settings:; start with `>` to run a command with arguments). The power menu says where to find safe mode in "Restart to advanced options".
 - **Microphone and camera in use:** a dot on their icon; click it to see which app.
 - **Tray icons pinned per dock.**
@@ -153,7 +153,7 @@ Ajustes que seguem os seus monitores, dock em qualquer borda, arranjos de telas 
 - **Dock:** número de notificações não lidas no ícone dos apps; arquivos recentes e Executar como administrador no botão direito.
 - **Esconder só com janela por cima:** esconder sozinha pode esperar uma janela por cima da dock; sem janela por cima (na área de trabalho), ela fica à mostra (Dock › Esconder › Quando esconder, também por monitor). Pedido nas issues.
 - **BatteryHub 2:** as baterias dos receptores USB são lidas dos ícones do BatteryHub na bandeja; o Nimbus não abre mais ele.
-- **Chegando na 2.1.1 (em teste):** a aba Baixados acha os downloads também na Área de Trabalho e na pasta de cada navegador, e não se perde mais entre arquivos de jogo; depois de um jogo trocar o modo da tela, a barra do Windows não volta a ocupar espaço embaixo da dock.
+- **Chegando na 2.2 (em desenvolvimento):** cantos da tela (issue #2), a opção *Todos* nos ícones da bandeja (issue #3) e correções: a aba Baixados acha os downloads também na Área de Trabalho e na pasta de cada navegador, e não se perde mais entre arquivos de jogo; depois de um jogo trocar o modo da tela, a barra do Windows não volta a ocupar espaço embaixo da dock.
 - **Iniciar:** a busca faz coisas (contas, unidades, janelas abertas, bloquear, suspender, "timer 10m", notas, esvaziar a lixeira) e abre pastas e comandos do Executar (%appdata%, regedit, ms-settings:; comece com `>` pra rodar um comando com argumentos). O menu de energia diz onde achar o modo de segurança em "Reiniciar nas opções avançadas".
 - **Microfone e câmera em uso:** um ponto no ícone deles; clique pra ver qual app.
 - **Bandeja fixada por dock.**

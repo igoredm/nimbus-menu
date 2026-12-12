@@ -17,6 +17,21 @@ Nimbus has its own settings window: right-click the dock → **Settings**. The f
 
 ## Versions
 
+### 2.2.0: in review on Windhawk
+
+A clock panel with timer and Pomodoro, progress and media buttons on the dock, screen corners and quick notices.
+
+- **Clock panel:** a timer of any length (type the minutes or use − and +), a stopwatch and Pomodoro with your own focus and break; up to three time zones. The dock's clock shows what's left.
+- **Dock:** progress on app icons (downloads, copies); the app's buttons in window previews (play/pause, next), like the taskbar; previews peek at the window and show minimized ones too; folders and the Recycle Bin on the dock; change an app's icon.
+- **Screen corners:** rest the mouse in a corner to open Start, the Center, Task view or the desktop (issue #2). Never in games or full screen.
+- **Quick notices** above the dock: charger, Caps Lock, headphones, keyboard language, USB drive (Open and Eject). "Copy code" on notifications with a verification code.
+- **Center:** keep awake (30 min, 2 h, until turned off); Game, Work and Call scenes (do not disturb, power and sound output at once, put back after). "Happening now" shows a running timer or download.
+- **Tray icons:** *All* shows every one at once (issue #3). **Volume:** right-click for Windows' sound settings, mixer and Mute. **Shelf:** "Copied", the latest texts of Windows' clipboard history (off by default).
+- **Apps open through Explorer**, as from the taskbar: a game opened from the dock no longer shows under Windhawk in Task Manager, and "Run as administrator" set in an app's Properties applies.
+- **BatteryHub:** with it open, its devices show with nothing to turn on.
+- **Fixes:** the Downloads tab also finds downloads on the Desktop and in each browser's folder; after a game changes the display mode, the Windows taskbar no longer takes up room under the dock; on Windhawk 1.x, shortcuts like Access's open and pinned Store apps show their icon (issue #6); a quick click in Start no longer becomes a drag; "Classic Windows panels" brings Control Panel back to the search.
+- **Guided setup:** two new questions; "Only what's new" asks only what came after your last round.
+
 ### 2.1.0: Dec 3, 2026 (published on Windhawk)
 
 Settings that follow your monitors, docks on any edge, screen layouts and downloads on the shelf.
@@ -30,7 +45,6 @@ Settings that follow your monitors, docks on any edge, screen layouts and downlo
 - **Dock:** unread notification count on app icons; each app's recent files and Run as administrator on right-click.
 - **Hide only under a window:** auto-hide can wait for a window over the dock; with no window over it (on the desktop) it stays visible (Dock › Hiding › When to hide, also per monitor). Asked in the issues.
 - **BatteryHub 2:** USB receivers' batteries are read from BatteryHub's notification-area icons; Nimbus no longer runs it.
-- **Coming in 2.2 (in development):** screen corners (issue #2), an *All* option for the tray icons (issue #3), and fixes: the Downloads tab also finds downloads on the Desktop and in each browser's folder, and no longer gets lost among game files; after a game changes the display mode, the Windows taskbar no longer takes up room under the dock again.
 - **Start:** the search does things (sums, units, open windows, lock, sleep, "timer 10m", notes, empty the Recycle Bin) and opens folders and Run commands (%appdata%, regedit, ms-settings:; start with `>` to run a command with arguments). The power menu says where to find safe mode in "Restart to advanced options".
 - **Microphone and camera in use:** a dot on their icon; click it to see which app.
 - **Tray icons pinned per dock.**
@@ -140,6 +154,21 @@ O Nimbus tem janela de ajustes própria: botão direito na dock → **Ajustes**.
 
 ### Versões
 
+**2.2.0: em revisão no Windhawk**
+
+Painel do relógio com timer e Pomodoro, progresso e botões de mídia na dock, cantos da tela e avisos rápidos.
+
+- **Painel do relógio:** timer de qualquer tamanho (digite os minutos ou use − e +), cronômetro e Pomodoro com foco e pausa seus; até três fusos horários. O relógio da dock mostra quanto falta.
+- **Dock:** progresso no ícone dos apps (downloads, cópias); os botões do app na prévia da janela (tocar/pausar, próxima), como na barra do Windows; a prévia espia a janela e mostra as minimizadas também; pastas e lixeira na dock; trocar o ícone de um app.
+- **Cantos da tela:** pare o mouse num canto pra abrir o Iniciar, a Central, a Visão de tarefas ou a área de trabalho (issue #2). Nunca em jogos ou tela cheia.
+- **Avisos rápidos** acima da dock: carregador, Caps Lock, fone, idioma do teclado, pendrive (Abrir e Ejetar). "Copiar código" nas notificações com código de verificação.
+- **Central:** manter acordado (30 min, 2 h, até desligar); cenas Jogo, Trabalho e Call (não incomodar, energia e saída de som de uma vez, e voltam depois). "Acontecendo agora" mostra um timer ou download em andamento.
+- **Ícones da bandeja:** *Todos* mostra todos de uma vez (issue #3). **Volume:** botão direito abre as configurações de som, o mixer e Mudo. **Prateleira:** "Copiados", os últimos textos do histórico da área de transferência do Windows (desligado por padrão).
+- **Os apps abrem pelo Explorador**, como pela barra do Windows: um jogo aberto pela dock não aparece mais dentro do Windhawk no Gerenciador de Tarefas, e o "Executar como administrador" marcado nas Propriedades de um app vale.
+- **BatteryHub:** com ele aberto, os aparelhos aparecem sem precisar ligar nada.
+- **Correções:** a aba Baixados acha os downloads também na Área de Trabalho e na pasta de cada navegador; depois de um jogo trocar o modo da tela, a barra do Windows não ocupa mais espaço embaixo da dock; no Windhawk 1.x, atalhos como o do Access abrem e apps da Store fixados mostram o ícone (issue #6); um clique rápido no Iniciar não vira mais arrastar; "Painéis clássicos do Windows" devolve o Painel de Controle à busca.
+- **Configuração guiada:** duas perguntas novas; "Só o que é novo" pergunta só o que veio depois da sua última rodada.
+
 **2.1.0: 3 dez. 2026 (publicada no Windhawk)**
 
 Ajustes que seguem os seus monitores, dock em qualquer borda, arranjos de telas e downloads na prateleira.
@@ -153,7 +182,6 @@ Ajustes que seguem os seus monitores, dock em qualquer borda, arranjos de telas 
 - **Dock:** número de notificações não lidas no ícone dos apps; arquivos recentes e Executar como administrador no botão direito.
 - **Esconder só com janela por cima:** esconder sozinha pode esperar uma janela por cima da dock; sem janela por cima (na área de trabalho), ela fica à mostra (Dock › Esconder › Quando esconder, também por monitor). Pedido nas issues.
 - **BatteryHub 2:** as baterias dos receptores USB são lidas dos ícones do BatteryHub na bandeja; o Nimbus não abre mais ele.
-- **Chegando na 2.2 (em desenvolvimento):** cantos da tela (issue #2), a opção *Todos* nos ícones da bandeja (issue #3) e correções: a aba Baixados acha os downloads também na Área de Trabalho e na pasta de cada navegador, e não se perde mais entre arquivos de jogo; depois de um jogo trocar o modo da tela, a barra do Windows não volta a ocupar espaço embaixo da dock.
 - **Iniciar:** a busca faz coisas (contas, unidades, janelas abertas, bloquear, suspender, "timer 10m", notas, esvaziar a lixeira) e abre pastas e comandos do Executar (%appdata%, regedit, ms-settings:; comece com `>` pra rodar um comando com argumentos). O menu de energia diz onde achar o modo de segurança em "Reiniciar nas opções avançadas".
 - **Microfone e câmera em uso:** um ponto no ícone deles; clique pra ver qual app.
 - **Bandeja fixada por dock.**

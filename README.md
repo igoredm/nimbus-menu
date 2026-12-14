@@ -17,7 +17,11 @@ Nimbus has its own settings window: right-click the dock → **Settings**. The f
 
 ## Versions
 
-### 2.2.0: in review on Windhawk
+### 2.2.1: in review on Windhawk
+
+- **Fix:** with the tray on, the bar could crash whenever the docks were rebuilt, at start or after a settings change (issue #7).
+
+### 2.2.0: published
 
 A clock panel with timer and Pomodoro, progress and media buttons on the dock, screen corners and quick notices.
 
@@ -154,7 +158,11 @@ O Nimbus tem janela de ajustes própria: botão direito na dock → **Ajustes**.
 
 ### Versões
 
-**2.2.0: em revisão no Windhawk**
+**2.2.1: em revisão no Windhawk**
+
+- **Correção:** com a bandeja ligada, a barra podia cair sempre que as docks eram refeitas, ao abrir ou ao mudar um ajuste (issue #7).
+
+**2.2.0: publicada**
 
 Painel do relógio com timer e Pomodoro, progresso e botões de mídia na dock, cantos da tela e avisos rápidos.
 

@@ -17,7 +17,7 @@ Nimbus has its own settings window: right-click the dock → **Settings**. The f
 
 ## Versions
 
-### 2.2.1: in review on Windhawk
+### 2.2.1: published
 
 - **Fix:** with the tray on, the bar could crash whenever the docks were rebuilt, at start or after a settings change (issue #7).
 
@@ -158,7 +158,7 @@ O Nimbus tem janela de ajustes própria: botão direito na dock → **Ajustes**.
 
 ### Versões
 
-**2.2.1: em revisão no Windhawk**
+**2.2.1: publicada**
 
 - **Correção:** com a bandeja ligada, a barra podia cair sempre que as docks eram refeitas, ao abrir ou ao mudar um ajuste (issue #7).
 
